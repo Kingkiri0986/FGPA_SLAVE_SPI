@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_fpga_spi_behav/xsimk.exe -simmode gui -wdb tb_fpga_spi_behav.wdb -simrunnum 0 -socket 55150
+Design successfully loaded
+Design Loading Memory Usage: 10872 KB (Peak: 10872 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 12340 KB (Peak: 12340 KB)
+Simulation CPU Usage: 234 ms

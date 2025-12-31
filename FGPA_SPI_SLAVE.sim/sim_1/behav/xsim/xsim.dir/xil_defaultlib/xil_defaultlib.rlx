@@ -1,0 +1,8 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/param/.Xilinx/FGPA_SPI_SLAVE/FGPA_SPI_SLAVE.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/param/.Xilinx/FGPA_SPI_SLAVE/FGPA_SPI_SLAVE.srcs/sim_1/new/tb_fgpa_spi.v,1766240280,verilog,,,,tb_fpga_spi,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/param/.Xilinx/FGPA_SPI_SLAVE/FGPA_SPI_SLAVE.srcs/sources_1/new/fpga_top.v,1766239944,verilog,,C:/Users/param/.Xilinx/FGPA_SPI_SLAVE/FGPA_SPI_SLAVE.srcs/sources_1/new/spi_slave.v,,fpga_top,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/param/.Xilinx/FGPA_SPI_SLAVE/FGPA_SPI_SLAVE.srcs/sources_1/new/spi_slave.v,1766239577,verilog,,C:/Users/param/.Xilinx/FGPA_SPI_SLAVE/FGPA_SPI_SLAVE.srcs/sim_1/new/tb_fgpa_spi.v,,spi_slave,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,

@@ -1,0 +1,174 @@
+Time resolution is 1 ps
+Time=0 rst_n=0 cs_n=1 sclk=0 mosi=0 miso=0 led=00
+Time=100000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=00
+=== Starting SPI Communication Test ===
+
+Test 1: Sending 0x55
+Time=200000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=00
+Time=500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=00
+Time=1000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=00
+Time=1500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=00
+Time=2000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=00
+Time=2500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=00
+Time=3000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=00
+Time=3500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=00
+Time=4000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=00
+Time=4500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=00
+Time=5000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=00
+Time=5500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=00
+Time=6000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=00
+Time=6500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=00
+Time=7000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=00
+Time=7500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=00
+Time=7525000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=15
+Time=8000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=15
+Time=8500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=15
+Time=9000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=15
+Time=9500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=15
+Time=10000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=15
+Time=10500000 rst_n=1 cs_n=1 sclk=1 mosi=1 miso=0 led=15
+Time=11000000 rst_n=1 cs_n=1 sclk=0 mosi=1 miso=0 led=15
+Time=11500000 rst_n=1 cs_n=1 sclk=1 mosi=1 miso=0 led=15
+Time=12000000 rst_n=1 cs_n=1 sclk=0 mosi=1 miso=0 led=15
+Sent: 0x55, Received: 0x00 (Expected: 0x00 on first transaction)
+
+Test 2: Sending 0xAA
+Time=12500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=15
+Time=13000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=15
+Time=13500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=15
+Time=14000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=15
+Time=14500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=15
+Time=15000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=15
+Time=15500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=15
+Time=16000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=15
+Time=16015000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=1 led=15
+Time=16500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=1 led=15
+Time=17000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=15
+Time=17015000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=15
+Time=17500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=15
+Time=18000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=15
+Time=18015000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=1 led=15
+Time=18500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=1 led=15
+Time=19000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=15
+Time=19500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=1 led=15
+Time=20000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=1 led=15
+Time=20015000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=15
+Time=20500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=15
+Time=20525000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=d5
+Time=21000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=d5
+Time=21500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=d5
+Time=22000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=d5
+Time=22500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=d5
+Time=23000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=d5
+Time=23500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=d5
+Time=24000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=d5
+Sent: 0xAA, Received: 0x2c (Expected: 0x56)
+
+Test 3: Sending 0x10
+Time=24500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=d5
+Time=25000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=d5
+Time=25015000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=d5
+Time=25500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=1 led=d5
+Time=26000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=d5
+Time=26500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=1 led=d5
+Time=27000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=d5
+Time=27015000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=d5
+Time=27500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=d5
+Time=28000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=d5
+Time=28015000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=d5
+Time=28500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=1 led=d5
+Time=29000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=1 led=d5
+Time=29015000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=d5
+Time=29500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=d5
+Time=30000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=d5
+Time=30015000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=d5
+Time=30500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=1 led=d5
+Time=31000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=d5
+Time=31500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=1 led=d5
+Time=32000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=d5
+Time=32015000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=d5
+Time=32500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=d5
+Time=32525000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=08
+Time=33000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=08
+Time=33500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=08
+Time=34000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=08
+Time=34500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=08
+Time=35000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=08
+Time=35500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=08
+Time=36000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=08
+Sent: 0x10, Received: 0xac (Expected: 0xAB)
+
+Test 4: Sending 0xFF
+Time=36500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=08
+Time=37000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=08
+Time=37500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=08
+Time=38000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=08
+Time=38500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=08
+Time=39000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=08
+Time=39500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=08
+Time=40000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=08
+Time=40500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=08
+Time=41000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=08
+Time=41015000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=1 led=08
+Time=41500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=1 led=08
+Time=42000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=1 led=08
+Time=42015000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=08
+Time=42500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=08
+Time=43000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=08
+Time=43500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=08
+Time=44000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=08
+Time=44015000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=1 led=08
+Time=44500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=1 led=08
+Time=44525000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=1 led=7f
+Time=45000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=1 led=7f
+Time=45015000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=7f
+Time=45500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=7f
+Time=46000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=7f
+Time=46500000 rst_n=1 cs_n=1 sclk=1 mosi=1 miso=0 led=7f
+Time=47000000 rst_n=1 cs_n=1 sclk=0 mosi=1 miso=0 led=7f
+Time=47500000 rst_n=1 cs_n=1 sclk=1 mosi=1 miso=0 led=7f
+Time=48000000 rst_n=1 cs_n=1 sclk=0 mosi=1 miso=0 led=7f
+Sent: 0xFF, Received: 0x12 (Expected: 0x11)
+
+Test 5: Sending 0x00
+Time=48500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=0 led=7f
+Time=49000000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=0 led=7f
+Time=49015000 rst_n=1 cs_n=0 sclk=0 mosi=1 miso=1 led=7f
+Time=49500000 rst_n=1 cs_n=0 sclk=1 mosi=1 miso=1 led=7f
+Time=50000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=1 led=7f
+Time=50015000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=7f
+Time=50500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=7f
+Time=51000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=7f
+Time=51500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=7f
+Time=52000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=7f
+Time=52500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=7f
+Time=53000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=7f
+Time=53500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=7f
+Time=54000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=7f
+Time=54500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=7f
+Time=55000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=7f
+Time=55500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=7f
+Time=56000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=7f
+Time=56500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=7f
+Time=56525000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=80
+Time=57000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=80
+Time=57500000 rst_n=1 cs_n=0 sclk=1 mosi=0 miso=0 led=80
+Time=58000000 rst_n=1 cs_n=0 sclk=0 mosi=0 miso=0 led=80
+Time=58500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=80
+Time=59000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=80
+Time=59500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=80
+Time=60000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=80
+Sent: 0x00, Received: 0x00 (Expected: 0x00)
+Time=60500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=80
+Time=61000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=80
+Time=61500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=80
+Time=62000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=80
+Time=62500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=80
+Time=63000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=80
+Time=63500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=80
+Time=64000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=80
+Time=64500000 rst_n=1 cs_n=1 sclk=1 mosi=0 miso=0 led=80
+Time=65000000 rst_n=1 cs_n=1 sclk=0 mosi=0 miso=0 led=80
+
+=== Test Complete ===
+$finish called at time : 65500 ns : File "C:/Users/param/.Xilinx/FGPA_SPI_SLAVE/FGPA_SPI_SLAVE.srcs/sim_1/new/tb_fgpa_spi.v" Line 117
